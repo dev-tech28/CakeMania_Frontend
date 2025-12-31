@@ -5,19 +5,34 @@ import cakeLogo from '../../assets/cakemania_logo.svg'
 function Dashboard() {
   return (
     <div>
-      <div className='logo-header'>
-        <div ><img src={cakeLogo} className='cake-logo' /></div>
+      {/* Top Header */}
+      <div className="header">
+        <div className="logo-section">
+          <img src={cakeLogo} alt="CakeMania" className ="cake-logo"/>
+        </div>
 
-        {/* <!-- Search Bar --> */}
-            <div className="search-container">
-                <input type="text" id="searchInput" className="search-input" placeholder="Search" />
-                <button className="search-btn" onclick="handleSearch()">
-                    <svg className="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <circle cx="11" cy="11" r="8"></circle>
-                        <path d="m21 21-4.35-4.35"></path>
-                    </svg>
-                </button>
-            </div>
+         {/* Search bar */}
+        <div className="search-section">
+          <input type="text" placeholder="Search" />
+          <button className="search-button">🔍</button>
+        </div>
+        
+        <div className="action-section">
+          <div className="action-item">❤️ Wishlist</div>
+          <div className="action-item">👤 My Account</div>
+          <div className="cart-item">0 item(s) - Rs 0.00 🛒</div>
+        </div>
+      </div>
+
+      {/* Menu Bar */}
+      <div className="menu-bar">
+        <a href="#">Our Collection</a>
+        <a href="#">About Us</a>
+        <a href="#">X-Mas And New Year Cakes</a>
+        <a href="#">Offers</a>
+        <a href="#">Track Your Order</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Menu Item</a>
       </div>
     </div>
   )
