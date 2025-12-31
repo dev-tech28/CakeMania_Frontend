@@ -1,0 +1,124 @@
+<svg viewBox="0 0 450 140" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients for premium look -->
+    <linearGradient id="cakeGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B9D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C9184A;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="cakeGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FEC84B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F59E0B;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="cakeGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#A78BFA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="textGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#EC4899;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="textGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6B7280;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4B5563;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Shadow filters -->
+    <filter id="shadow1" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Elegant cake illustration -->
+  <g transform="translate(25, 20)" filter="url(#shadow1)">
+    <!-- Plate base -->
+    <ellipse cx="45" cy="95" rx="48" ry="6" fill="#E5E7EB" opacity="0.6"/>
+    
+    <!-- Bottom tier with gradient -->
+    <path d="M 10 75 L 10 88 Q 10 92 14 92 L 76 92 Q 80 92 80 88 L 80 75 Z" fill="url(#cakeGrad1)"/>
+    <ellipse cx="45" cy="75" rx="35" ry="10" fill="#FF6B9D"/>
+    <ellipse cx="45" cy="75" rx="35" ry="10" fill="url(#cakeGrad1)" opacity="0.8"/>
+    
+    <!-- Cream layer -->
+    <ellipse cx="45" cy="74" rx="36" ry="4" fill="#FFF5F7"/>
+    
+    <!-- Middle tier -->
+    <path d="M 18 56 L 18 68 Q 18 71 21 71 L 69 71 Q 72 71 72 68 L 72 56 Z" fill="url(#cakeGrad2)"/>
+    <ellipse cx="45" cy="56" rx="27" ry="8" fill="#FEC84B"/>
+    <ellipse cx="45" cy="56" rx="27" ry="8" fill="url(#cakeGrad2)" opacity="0.8"/>
+    
+    <!-- Cream layer -->
+    <ellipse cx="45" cy="55" rx="28" ry="3" fill="#FFFBEB"/>
+    
+    <!-- Top tier -->
+    <path d="M 26 40 L 26 50 Q 26 53 29 53 L 61 53 Q 64 53 64 50 L 64 40 Z" fill="url(#cakeGrad3)"/>
+    <ellipse cx="45" cy="40" rx="19" ry="6" fill="#A78BFA"/>
+    <ellipse cx="45" cy="40" rx="19" ry="6" fill="url(#cakeGrad3)" opacity="0.8"/>
+    
+    <!-- Cream topping -->
+    <ellipse cx="45" cy="39" rx="20" ry="3" fill="#F5F3FF"/>
+    
+    <!-- Strawberry on top -->
+    <path d="M 45 32 Q 42 36 45 38 Q 48 36 45 32 Z" fill="#DC2626"/>
+    <circle cx="45" cy="32" r="5" fill="#EF4444"/>
+    <ellipse cx="45" cy="30" rx="3" ry="1.5" fill="#22C55E"/>
+    
+    <!-- Decorative elements -->
+    <circle cx="35" cy="78" r="2.5" fill="#FFF" opacity="0.9"/>
+    <circle cx="45" cy="80" r="2.5" fill="#FFF" opacity="0.9"/>
+    <circle cx="55" cy="78" r="2.5" fill="#FFF" opacity="0.9"/>
+    
+    <circle cx="38" cy="58" r="2" fill="#FFF" opacity="0.8"/>
+    <circle cx="52" cy="59" r="2" fill="#FFF" opacity="0.8"/>
+    
+    <!-- Sparkle effects -->
+    <g fill="#FBBF24" filter="url(#glow)">
+      <path d="M 8 45 l 1.5 5 l 5 1.5 l -5 1.5 l -1.5 5 l -1.5 -5 l -5 -1.5 l 5 -1.5 z" opacity="0.9"/>
+      <path d="M 82 62 l 2 6 l 6 2 l -6 2 l -2 6 l -2 -6 l -6 -2 l 6 -2 z" opacity="0.9"/>
+      <path d="M 15 85 l 1 3 l 3 1 l -3 1 l -1 3 l -1 -3 l -3 -1 l 3 -1 z" opacity="0.7"/>
+      <path d="M 75 38 l 1 3 l 3 1 l -3 1 l -1 3 l -1 -3 l -3 -1 l 3 -1 z" opacity="0.7"/>
+    </g>
+    
+    <!-- Decorative swirl accent -->
+    <path d="M 5 25 Q 8 20 12 22 Q 15 24 13 28" stroke="#F59E0B" stroke-width="2" fill="none" opacity="0.6" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Main text: CakeMania -->
+  <g filter="url(#shadow1)">
+    <text x="115" y="70" font-family="'Georgia', 'Times New Roman', serif" font-size="46" font-weight="bold" fill="url(#textGrad1)" letter-spacing="1">
+      Cake<tspan font-style="italic">Mania</tspan>
+    </text>
+  </g>
+  
+  <!-- Tagline: DeliciousCakes -->
+  <text x="118" y="95" font-family="'Verdana', sans-serif" font-size="15" font-weight="500" fill="url(#textGrad2)" letter-spacing="3">
+    DELICIOUS CAKES
+  </text>
+  
+  <!-- Decorative underline -->
+  <path d="M 115 100 Q 245 98 375 100" stroke="url(#textGrad1)" stroke-width="2" fill="none" opacity="0.5"/>
+  
+  <!-- Small decorative elements around text -->
+  <circle cx="108" cy="68" r="3" fill="#F59E0B" opacity="0.6"/>
+  <circle cx="380" cy="68" r="3" fill="#EC4899" opacity="0.6"/>
+</svg>

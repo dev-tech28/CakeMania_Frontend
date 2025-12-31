@@ -1,0 +1,88 @@
+.container {
+  display: flex;
+  height: 100vh;
+
+  background-image: url("../../../assets/cakerightPic.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* background: linear-gradient(to right, #4b00ff, #7b2cff); */
+}
+
+/* .left {
+  flex: 1;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 60px;
+} */
+
+.left h1 {
+  font-size: 40px;
+}
+
+.left p {
+  font-size: 20px;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 700px; 
+}
+
+.form {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  height: 500px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.form h2 {
+  margin-bottom: 20px;
+}
+
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.forgot {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.signup {
+  background: #4b00ff;
+  color: white;
+}
+
+.signin {
+  background: #e0e0e0;
+}
+
+.error {
+  color: red;
+  font-size: 10px;
+  display: block;
+  margin-bottom: 8px;
+}
